@@ -1,5 +1,5 @@
 # LinguaAI — AI Language Translation Tool
-
+https://linguaai-translator-ziwr.onrender.com/ - LIVE LINK
 A clean, modern, and responsive web application for translating text across 52 languages, built as **CodeAlpha Artificial Intelligence Internship — Task 1**.
 
 ## Features
