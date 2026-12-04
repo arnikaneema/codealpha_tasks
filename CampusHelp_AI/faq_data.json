@@ -1,0 +1,564 @@
+{
+  "metadata": {
+    "dataset_name": "CampusHelp AI Sample FAQ Dataset",
+    "version": "1.0.0",
+    "disclaimer": "All answers in this dataset are illustrative demonstration examples only. Replace them with verified institutional policies, schedules, fee structures, and official contact channels before deploying in a live college environment."
+  },
+  "faqs": [
+    {
+      "id": "FAQ-001",
+      "category": "Admissions",
+      "question": "How do I apply for admission to the college?",
+      "answer": "[Sample FAQ] Applicants typically submit an online admission form through the institution's official Admissions Portal, upload scanned academic transcripts and identification documents, and pay the applicable application processing fee before the published deadline. Please check your institution's official Admissions Office page for exact steps and dates.",
+      "alternative_phrasings": [
+        "What is the admission application process?",
+        "Steps to apply for college admission",
+        "Where do I submit my admission form?",
+        "How can new students apply to join?"
+      ]
+    },
+    {
+      "id": "FAQ-002",
+      "category": "Admissions",
+      "question": "What is the eligibility criteria for undergraduate programs?",
+      "answer": "[Sample FAQ] Eligibility generally depends on completing higher secondary education (10+2 or equivalent) from a recognized board and meeting program-specific subject or minimum score requirements. Verify exact cutoffs and subject prerequisites in your institution's official admission prospectus.",
+      "alternative_phrasings": [
+        "Who is eligible to apply for bachelor degree courses?",
+        "Minimum qualification needed for undergraduate admission",
+        "Requirements to get into an undergraduate course",
+        "Admission eligibility rules for UG courses"
+      ]
+    },
+    {
+      "id": "FAQ-003",
+      "category": "Admissions",
+      "question": "What documents are required during admission?",
+      "answer": "[Sample FAQ] Commonly requested documents include previous academic mark sheets and certificates, transfer or migration certificate, government-issued photo ID, passport-size photographs, and category or scholarship certificates if applicable. Confirm the official document checklist with the Admissions Office.",
+      "alternative_phrasings": [
+        "Which certificates do I need to bring for admission?",
+        "Checklist of admission documents",
+        "Paperwork needed for enrollment and verification",
+        "What records must be submitted at admission?"
+      ]
+    },
+    {
+      "id": "FAQ-004",
+      "category": "Admissions",
+      "question": "Are entrance exams required for admission?",
+      "answer": "[Sample FAQ] Depending on the program, admissions may be merit-based on prior qualifying scores or require a national, state, or institution-level entrance test and interview. Check the specific program guidelines published by your college.",
+      "alternative_phrasings": [
+        "Do I need to take an entrance test to get admitted?",
+        "Is admission merit based or entrance exam based?",
+        "Are interviews or aptitude tests part of admission?"
+      ]
+    },
+    {
+      "id": "FAQ-005",
+      "category": "Admissions",
+      "question": "How can I check my admission application status?",
+      "answer": "[Sample FAQ] Applicants can usually track their application progress by logging into the Admissions Portal with their registered application ID and credentials, or by reviewing official merit list announcements published by the Admissions Office.",
+      "alternative_phrasings": [
+        "Where do I track my submitted admission form?",
+        "How do I know if my admission is confirmed?",
+        "Check selection status and merit list"
+      ]
+    },
+    {
+      "id": "FAQ-006",
+      "category": "Courses and academics",
+      "question": "What academic programs and courses are offered?",
+      "answer": "[Sample FAQ] Colleges typically offer undergraduate, postgraduate, and diploma programs across disciplines such as Engineering, Computer Science, Management, Sciences, Humanities, and Commerce. Refer to your institution's official academic catalog for the complete list of accredited programs.",
+      "alternative_phrasings": [
+        "Which degrees and branches are available at the college?",
+        "List of departments and academic programs",
+        "What majors and specializations can I study?"
+      ]
+    },
+    {
+      "id": "FAQ-007",
+      "category": "Courses and academics",
+      "question": "What are the college timings?",
+      "answer": "[Sample FAQ] In this illustrative campus setup, regular academic classes and administrative offices generally operate during standard daytime hours on weekdays, with specific lab or department schedules varying by program. Please consult your institution's official timetable and academic handbook for exact opening and closing times.",
+      "alternative_phrasings": [
+        "When does the college open and close?",
+        "College opening and closing hours",
+        "What are the campus working hours?",
+        "Until what time does the college stay open?",
+        "Daily class schedule and college hours"
+      ]
+    },
+    {
+      "id": "FAQ-008",
+      "category": "Courses and academics",
+      "question": "How can I choose or change my elective subjects?",
+      "answer": "[Sample FAQ] Elective selection and add/drop requests are normally submitted through the Student Academic Portal during the designated registration window at the start of the semester, subject to department approval and seat availability.",
+      "alternative_phrasings": [
+        "Can I switch my elective course?",
+        "Process for selecting open electives",
+        "How does course add or drop work?"
+      ]
+    },
+    {
+      "id": "FAQ-009",
+      "category": "Courses and academics",
+      "question": "Where can I find the course syllabus and academic calendar?",
+      "answer": "[Sample FAQ] Course syllabi, curriculum outlines, and the semester academic calendar are typically hosted on the university or college website under the Academics section and inside the Learning Management System (LMS).",
+      "alternative_phrasings": [
+        "How to download the semester syllabus?",
+        "Where is the academic calendar and holiday list?",
+        "Find curriculum details for my subjects"
+      ]
+    },
+    {
+      "id": "FAQ-010",
+      "category": "Courses and academics",
+      "question": "How does the grading and credit system work?",
+      "answer": "[Sample FAQ] Most modern degree programs follow a credit-based evaluation framework combining continuous internal assessments and end-semester examinations, reported through letter grades and SGPA/CGPA. Refer to your official academic regulations for exact credit weights and grade scales.",
+      "alternative_phrasings": [
+        "How are CGPA and SGPA calculated?",
+        "Explain the credit system and grading policy",
+        "What is the passing grade in courses?"
+      ]
+    },
+    {
+      "id": "FAQ-011",
+      "category": "Attendance",
+      "question": "What is the minimum attendance requirement?",
+      "answer": "[Sample FAQ] Institutions commonly require students to maintain a minimum prescribed attendance percentage (often around 75% in standard academic regulations) in lectures and practicals to be eligible for end-semester examinations. Check your official student handbook for your institution's exact rule.",
+      "alternative_phrasings": [
+        "How much attendance is mandatory for exams?",
+        "Required attendance percentage in college",
+        "Minimum classes needed to sit for semester exams"
+      ]
+    },
+    {
+      "id": "FAQ-012",
+      "category": "Attendance",
+      "question": "How can I check my current attendance percentage?",
+      "answer": "[Sample FAQ] Students can normally view subject-wise attendance records in real time by logging into the Student ERP Portal or official campus mobile app, or by checking with their faculty advisor.",
+      "alternative_phrasings": [
+        "Where do I see my attendance record?",
+        "Track my class attendance online",
+        "How to view subject wise attendance status?"
+      ]
+    },
+    {
+      "id": "FAQ-013",
+      "category": "Attendance",
+      "question": "What happens if my attendance falls below the required threshold?",
+      "answer": "[Sample FAQ] Falling short of the mandatory attendance threshold may result in an attendance shortage warning, academic counseling, or debarment from appearing in the end-semester examination for that course unless condoned under official rules.",
+      "alternative_phrasings": [
+        "Consequences of low attendance shortage",
+        "Will I be detained if my attendance is short?",
+        "Penalty for missing too many classes"
+      ]
+    },
+    {
+      "id": "FAQ-014",
+      "category": "Attendance",
+      "question": "Can medical or official leave be condoned in attendance?",
+      "answer": "[Sample FAQ] Many institutions allow limited attendance condonation for genuine medical emergencies supported by valid medical certificates and timely submission to the department or Dean's office. Consult your college's official leave and condonation policy.",
+      "alternative_phrasings": [
+        "How do I apply for medical leave attendance exemption?",
+        "Does sick leave count toward attendance?",
+        "Submit medical certificate for missed classes"
+      ]
+    },
+    {
+      "id": "FAQ-015",
+      "category": "Attendance",
+      "question": "How do I apply for duty leave for college events or competitions?",
+      "answer": "[Sample FAQ] Students representing the college in hackathons, sports, NSS, NCC, or authorized events generally submit a prior Duty Leave request endorsed by the faculty coordinator or club mentor before the event.",
+      "alternative_phrasings": [
+        "Will I get attendance for participating in competitions?",
+        "Process for event duty leave approval",
+        "Excuse absence for official college representation"
+      ]
+    },
+    {
+      "id": "FAQ-016",
+      "category": "Examinations",
+      "question": "Where can I check the examination timetable and schedule?",
+      "answer": "[Sample FAQ] Mid-semester and end-semester examination schedules are typically published by the Controller of Examinations on the official notice board, college website, and Student Portal ahead of the exam window.",
+      "alternative_phrasings": [
+        "When will the semester exam date sheet be released?",
+        "Find final exam dates and room seating plan",
+        "Where is the exam schedule posted?"
+      ]
+    },
+    {
+      "id": "FAQ-017",
+      "category": "Examinations",
+      "question": "How do I download my exam hall ticket or admit card?",
+      "answer": "[Sample FAQ] Eligible students with cleared dues and required attendance can usually download their digital admit card from the Examination Portal prior to the exams and carry a printed copy along with their student ID card.",
+      "alternative_phrasings": [
+        "Where can I get my examination admit card?",
+        "Steps to download semester hall ticket",
+        "Admit card availability for exams"
+      ]
+    },
+    {
+      "id": "FAQ-018",
+      "category": "Examinations",
+      "question": "What is the process for exam revaluation or rechecking?",
+      "answer": "[Sample FAQ] After results are declared, students who wish to request answer-script inspection or revaluation normally apply online through the Examination Portal within the notified window and pay the prescribed review fee per paper.",
+      "alternative_phrasings": [
+        "How to apply for paper rechecking or re-evaluation?",
+        "Request review of semester exam marks",
+        "Challenge examination grades or scores"
+      ]
+    },
+    {
+      "id": "FAQ-019",
+      "category": "Examinations",
+      "question": "How do supplementary or backlog exams work?",
+      "answer": "[Sample FAQ] Students who do not clear a course in the regular attempt can register for supplementary or arrear examinations during the next notified exam cycle by submitting the backlog exam form before the deadline.",
+      "alternative_phrasings": [
+        "When can I retake a failed subject exam?",
+        "Rules for arrear and compartment exams",
+        "How to clear a backlog paper?"
+      ]
+    },
+    {
+      "id": "FAQ-020",
+      "category": "Examinations",
+      "question": "What items are allowed or prohibited in the examination hall?",
+      "answer": "[Sample FAQ] Students are typically required to carry their student ID card, hall ticket, and permitted stationery. Mobile phones, smartwatches, programmable devices, and unauthorized notes are strictly prohibited unless explicitly permitted.",
+      "alternative_phrasings": [
+        "Exam hall rules and calculator policy",
+        "Are smartwatches or phones allowed in exams?",
+        "What should I bring to the exam room?"
+      ]
+    },
+    {
+      "id": "FAQ-021",
+      "category": "Fees and payments",
+      "question": "How can I pay my college tuition and semester fees?",
+      "answer": "[Sample FAQ] Tuition and semester fees are generally paid online via the Student Fee Portal using net banking, UPI, debit/credit cards, or authorized bank challan methods. Refer to your institution's Accounts Office instructions for verified payment links.",
+      "alternative_phrasings": [
+        "Online payment methods for college fees",
+        "Where do I pay my semester tuition?",
+        "Accepted modes of fee payment"
+      ]
+    },
+    {
+      "id": "FAQ-022",
+      "category": "Fees and payments",
+      "question": "Where can I download my fee receipt?",
+      "answer": "[Sample FAQ] Once a fee transaction is confirmed, digital receipts are usually available under the Payment History section of the Student Portal, or can be requested from the Accounts Office with your transaction reference.",
+      "alternative_phrasings": [
+        "How to get a copy of my tuition payment receipt?",
+        "Download fee payment acknowledgment",
+        "Lost my college fee challan or receipt"
+      ]
+    },
+    {
+      "id": "FAQ-023",
+      "category": "Fees and payments",
+      "question": "Are scholarships or financial aid options available?",
+      "answer": "[Sample FAQ] Colleges often support merit-based scholarships, need-based financial aid, and government scholarship portals. Students should check the Scholarship Cell or Financial Aid Office announcements for eligibility criteria and application deadlines.",
+      "alternative_phrasings": [
+        "How to apply for college scholarships and fee waivers?",
+        "Is financial assistance available for students?",
+        "Merit scholarship and education loan guidance"
+      ]
+    },
+    {
+      "id": "FAQ-024",
+      "category": "Fees and payments",
+      "question": "Can I pay the tuition fees in installments?",
+      "answer": "[Sample FAQ] Installment plans or deferred payment requests are subject to institutional policy and typically require formal approval from the Finance or Accounts Office before the fee due date.",
+      "alternative_phrasings": [
+        "Is an EMI or part payment option available for fees?",
+        "Request extension or split payment for semester fee",
+        "Pay college fees in two installments"
+      ]
+    },
+    {
+      "id": "FAQ-025",
+      "category": "Fees and payments",
+      "question": "What is the fee refund policy upon admission cancellation?",
+      "answer": "[Sample FAQ] Fee refund eligibility and deduction rules follow the institution's official refund policy and relevant higher-education regulatory guidelines based on the withdrawal date. Contact the Admissions and Accounts Office for the formal refund schedule.",
+      "alternative_phrasings": [
+        "How do I get a refund if I withdraw my admission?",
+        "Cancellation charges and tuition refund rules",
+        "Process to claim security deposit refund"
+      ]
+    },
+    {
+      "id": "FAQ-026",
+      "category": "Placements and internships",
+      "question": "How does the campus placement cell support students?",
+      "answer": "[Sample FAQ] The Training and Placement Cell coordinates campus recruitment drives, industry networking, internship opportunities, career counseling, and skill-readiness workshops. Check your institution's Placement Office portal for current campus recruitment updates.",
+      "alternative_phrasings": [
+        "What services does the career and placement office provide?",
+        "How does college help students get jobs?",
+        "Role of the training and placement department"
+      ]
+    },
+    {
+      "id": "FAQ-027",
+      "category": "Placements and internships",
+      "question": "How do I register for campus placements and recruitment drives?",
+      "answer": "[Sample FAQ] Final-year and eligible students usually register on the official Placement Portal during the placement registration window by updating their academic profile, resume, and preference details.",
+      "alternative_phrasings": [
+        "Sign up for college job placements",
+        "Where do students apply for visiting companies?",
+        "Placement portal registration steps"
+      ]
+    },
+    {
+      "id": "FAQ-028",
+      "category": "Placements and internships",
+      "question": "Are internships mandatory as part of the curriculum?",
+      "answer": "[Sample FAQ] Many degree programs include mandatory summer or final-semester internships carrying academic credits, while others offer optional credit internships. Check your department curriculum guidelines for internship duration and reporting requirements.",
+      "alternative_phrasings": [
+        "Do students have to complete an internship to graduate?",
+        "How do academic credits for summer internships work?",
+        "Guidelines for student internship approval and NOC"
+      ]
+    },
+    {
+      "id": "FAQ-029",
+      "category": "Placements and internships",
+      "question": "What resume and interview preparation support is provided?",
+      "answer": "[Sample FAQ] Placement cells commonly organize aptitude training, mock technical and HR interviews, resume review clinics, and coding or communication workshops to help students prepare for employer assessments.",
+      "alternative_phrasings": [
+        "Does the college offer mock interviews or resume reviews?",
+        "Training workshops for job interviews and aptitude tests",
+        "How to prepare for campus recruitment?"
+      ]
+    },
+    {
+      "id": "FAQ-030",
+      "category": "Placements and internships",
+      "question": "Who is eligible to participate in campus placement drives?",
+      "answer": "[Sample FAQ] Eligibility for each recruitment drive depends on the hiring organization's criteria (such as degree branch, CGPA cutoff, and active backlog limits) alongside the college's placement policy.",
+      "alternative_phrasings": [
+        "Can students with backlogs sit for placements?",
+        "Eligibility rules for campus job interviews",
+        "Minimum CGPA criteria for placement drives"
+      ]
+    },
+    {
+      "id": "FAQ-031",
+      "category": "Library",
+      "question": "What are the library opening and closing hours?",
+      "answer": "[Sample FAQ] Campus libraries typically operate during regular weekday academic hours, often with extended reading-room hours during examination weeks and adjusted hours on weekends. Check the official Library notice board for exact timings.",
+      "alternative_phrasings": [
+        "When does the college library open and close?",
+        "Library working hours and reading room timings",
+        "Is the library open on weekends or during exams?"
+      ]
+    },
+    {
+      "id": "FAQ-032",
+      "category": "Library",
+      "question": "How many books can a student borrow from the library?",
+      "answer": "[Sample FAQ] Borrowing quotas and loan durations depend on student level (undergraduate, postgraduate, or research) as specified in the Library Circulation Policy. Check with the library desk or OPAC portal for your account limit.",
+      "alternative_phrasings": [
+        "Library book borrowing limit and return period",
+        "How long can I keep an issued library book?",
+        "Can I renew borrowed textbooks?"
+      ]
+    },
+    {
+      "id": "FAQ-033",
+      "category": "Library",
+      "question": "How do I get a library card or activate borrowing access?",
+      "answer": "[Sample FAQ] In many colleges, the student ID card doubles as the library smart card once activated at the Library Registration Desk after admission verification.",
+      "alternative_phrasings": [
+        "How to issue a library membership card?",
+        "Activate student ID for borrowing library books",
+        "Where do freshers register for library access?"
+      ]
+    },
+    {
+      "id": "FAQ-034",
+      "category": "Library",
+      "question": "Does the library provide access to digital journals and e-books?",
+      "answer": "[Sample FAQ] College libraries frequently provide subscribed access to online research databases, e-books, and academic journals via campus network authentication or remote library portal login.",
+      "alternative_phrasings": [
+        "Can students access online research papers and e-resources?",
+        "How to log in to the digital library from home?",
+        "Availability of IEEE or academic journal subscriptions"
+      ]
+    },
+    {
+      "id": "FAQ-035",
+      "category": "Library",
+      "question": "What happens if a borrowed library book is returned late?",
+      "answer": "[Sample FAQ] Overdue books generally incur a daily late fine or temporary borrowing suspension according to the Library Rules, and lost or damaged books must be replaced or compensated per institutional guidelines.",
+      "alternative_phrasings": [
+        "Library overdue fine and late return penalty",
+        "What should I do if I lose a library book?",
+        "Charges for returning library books after due date"
+      ]
+    },
+    {
+      "id": "FAQ-036",
+      "category": "Campus facilities",
+      "question": "Is hostel accommodation available on campus?",
+      "answer": "[Sample FAQ] Institutions with residential facilities typically offer separate hostel accommodations allocated through an annual hostel application process based on availability, distance, and institutional priority rules. Contact the Hostel Office for room allotment details.",
+      "alternative_phrasings": [
+        "How do I apply for college hostel rooms?",
+        "Does the campus have student dormitories or residence halls?",
+        "Hostel allotment and mess facility details"
+      ]
+    },
+    {
+      "id": "FAQ-037",
+      "category": "Campus facilities",
+      "question": "How do I connect to the campus Wi-Fi network?",
+      "answer": "[Sample FAQ] Students generally connect to the campus wireless network using their official institutional email or student portal credentials after registering their device MAC address if required by the IT Helpdesk.",
+      "alternative_phrasings": [
+        "Where do I get the college Wi-Fi username and password?",
+        "How to set up internet access on laptop and phone on campus?",
+        "Campus wireless network login steps"
+      ]
+    },
+    {
+      "id": "FAQ-038",
+      "category": "Campus facilities",
+      "question": "Are cafeteria and dining facilities available on campus?",
+      "answer": "[Sample FAQ] Most campuses feature student cafeterias, food courts, and drinking-water stations offering meals and refreshments during campus hours. Check campus directory signage for specific canteen locations and operating times.",
+      "alternative_phrasings": [
+        "Where is the college canteen located?",
+        "Food court and dining options on campus",
+        "Cafeteria timings and meal availability"
+      ]
+    },
+    {
+      "id": "FAQ-039",
+      "category": "Campus facilities",
+      "question": "Does the college provide bus or transport facilities?",
+      "answer": "[Sample FAQ] Many colleges operate scheduled shuttle or bus routes connecting major city stops to the campus on a semester pass basis. Check the Transport Office for official route maps and pass registration.",
+      "alternative_phrasings": [
+        "How to apply for a college bus pass?",
+        "Campus shuttle routes and transportation service",
+        "Is college transport available for day scholars?"
+      ]
+    },
+    {
+      "id": "FAQ-040",
+      "category": "Campus facilities",
+      "question": "Is there a medical room or health center on campus?",
+      "answer": "[Sample FAQ] Campuses usually maintain a first-aid medical room or health center staffed during working hours to assist students with minor ailments, first aid, and emergency referrals.",
+      "alternative_phrasings": [
+        "Where can students go for first aid or medical help?",
+        "Is a doctor or nurse available on campus?",
+        "Campus infirmary and emergency health support"
+      ]
+    },
+    {
+      "id": "FAQ-041",
+      "category": "Student support",
+      "question": "How can I get a bonafide certificate or official transcript?",
+      "answer": "[Sample FAQ] Students typically submit an online request through the Student Service Portal or visit the Academic Registrar's Office with their ID card to request bonafide certificates, transcripts, or character certificates.",
+      "alternative_phrasings": [
+        "Process to apply for a bonafide student letter",
+        "How do I request official academic transcripts?",
+        "Get enrollment verification certificate from college"
+      ]
+    },
+    {
+      "id": "FAQ-042",
+      "category": "Student support",
+      "question": "What should I do if I lose my student ID card?",
+      "answer": "[Sample FAQ] Report a lost ID card promptly to the Student Affairs or Administrative Office, submit a duplicate ID card application, and pay the applicable re-issuance fee if required.",
+      "alternative_phrasings": [
+        "How to apply for a replacement or duplicate ID card?",
+        "My college ID card is damaged or missing",
+        "Steps to reissue student identity card"
+      ]
+    },
+    {
+      "id": "FAQ-043",
+      "category": "Student support",
+      "question": "Are counseling and mental health support services available?",
+      "answer": "[Sample FAQ] Many institutions offer confidential student counseling and wellness support services where students can schedule appointments with qualified counselors for academic stress, personal well-being, or career guidance.",
+      "alternative_phrasings": [
+        "How to book an appointment with the campus counselor?",
+        "Student wellness and mental health assistance",
+        "Support for academic stress or personal counseling"
+      ]
+    },
+    {
+      "id": "FAQ-044",
+      "category": "Student support",
+      "question": "Whom should I contact for IT, student portal, or password reset issues?",
+      "answer": "[Sample FAQ] For login problems, institutional email setup, or LMS/ERP portal troubleshooting, students should reach out to the Campus IT Helpdesk or use the self-service password reset link on the portal login page.",
+      "alternative_phrasings": [
+        "I forgot my student portal password",
+        "College email login not working",
+        "Technical support for LMS and ERP account"
+      ]
+    },
+    {
+      "id": "FAQ-045",
+      "category": "Student support",
+      "question": "How does the student grievance redressal system work?",
+      "answer": "[Sample FAQ] Students can submit academic or campus-related grievances through the official Grievance Redressal Portal or Student Welfare Office, where complaints are reviewed confidentially by the designated committee.",
+      "alternative_phrasings": [
+        "Where can students file a complaint or feedback?",
+        "Anti-ragging and student grievance reporting process",
+        "How to escalate an unresolved campus issue?"
+      ]
+    },
+    {
+      "id": "FAQ-046",
+      "category": "Events and activities",
+      "question": "How can I join student clubs and societies?",
+      "answer": "[Sample FAQ] Most colleges host a Student Clubs Orientation or registration drive at the beginning of the academic year where students can sign up for technical, cultural, literary, photography, or social-service clubs.",
+      "alternative_phrasings": [
+        "Sign up for technical and cultural clubs",
+        "What student organizations can freshers join?",
+        "How to become a member of a campus society?"
+      ]
+    },
+    {
+      "id": "FAQ-047",
+      "category": "Events and activities",
+      "question": "What annual cultural and technical fests are organized?",
+      "answer": "[Sample FAQ] Colleges typically host annual flagship technical symposiums, hackathons, and cultural festivals organized by student councils in collaboration with faculty coordinators. Watch official campus announcements for event dates and themes.",
+      "alternative_phrasings": [
+        "Does the college host an annual fest or hackathon?",
+        "Tell me about cultural festivals and tech events",
+        "Major annual student celebrations on campus"
+      ]
+    },
+    {
+      "id": "FAQ-048",
+      "category": "Events and activities",
+      "question": "How do students participate in sports and athletic events?",
+      "answer": "[Sample FAQ] Interested students can attend sports trials announced by the Physical Education or Sports Department and register for indoor, outdoor, or inter-collegiate tournaments.",
+      "alternative_phrasings": [
+        "How to join the college cricket, football, or basketball team?",
+        "Campus gym and sports facilities access",
+        "Sign up for inter-college sports tournaments"
+      ]
+    },
+    {
+      "id": "FAQ-049",
+      "category": "Events and activities",
+      "question": "Where can I view upcoming campus events and announcements?",
+      "answer": "[Sample FAQ] Upcoming seminars, workshops, guest lectures, and student activities are normally posted on the official Campus Events Calendar, Student Portal notice board, and verified institutional newsletters.",
+      "alternative_phrasings": [
+        "How do I stay updated on workshops and seminars?",
+        "Campus notice board for student activities",
+        "Calendar of upcoming college events"
+      ]
+    },
+    {
+      "id": "FAQ-050",
+      "category": "Events and activities",
+      "question": "How can a student group propose or organize a new campus event?",
+      "answer": "[Sample FAQ] Student clubs or organizers generally submit an event proposal outlining the agenda, venue, budget, and faculty advisor approval to the Student Activities Office ahead of the planned date.",
+      "alternative_phrasings": [
+        "Process to book the auditorium for a student event",
+        "How to get permission to host a workshop or club activity?",
+        "Guidelines for organizing a campus event"
+      ]
+    }
+  ]
+}

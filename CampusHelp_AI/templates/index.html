@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusHelp AI – Your Smart Campus Information Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="app-shell">
+        <!-- Top Navigation Header -->
+        <header class="top-header">
+            <div class="header-left">
+                <button id="sidebar-toggle" class="icon-btn mobile-only" type="button" aria-label="Toggle FAQ topics sidebar" aria-expanded="false">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+                <div class="brand">
+                    <div class="brand-logo" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                    </div>
+                    <div class="brand-text">
+                        <h1>CampusHelp AI</h1>
+                        <p class="tagline">Your Smart Campus Information Assistant</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <span class="status-pill" title="Local TF-IDF + NLTK NLP Engine Active">
+                    <span class="status-dot"></span>
+                    NLP Engine Ready · {{ faq_count }} Sample FAQs
+                </span>
+                <button id="clear-chat-btn" class="clear-btn" type="button" title="Clear conversation history">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="3 6 5 6 21 6"></polyline>
+                        <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                    </svg>
+                    <span>Clear Chat</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Workspace -->
+        <div class="workspace">
+            <!-- Sidebar: Categories & Quick Prompts -->
+            <aside id="topics-sidebar" class="sidebar" aria-label="Campus FAQ Topics">
+                <div class="sidebar-header">
+                    <h2>FAQ Categories</h2>
+                    <button id="sidebar-close" class="icon-btn mobile-only" type="button" aria-label="Close sidebar">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+                <p class="sidebar-subtitle">Click any topic to try a sample question:</p>
+
+                <div class="category-list">
+                    {% for item in categories %}
+                    <button
+                        type="button"
+                        class="category-item suggestion-trigger"
+                        data-question="{{ item.sample_question }}"
+                        title="Ask: {{ item.sample_question }}"
+                    >
+                        <span class="category-name">{{ item.category }}</span>
+                        <span class="category-count">{{ item.count }}</span>
+                    </button>
+                    {% endfor %}
+                </div>
+
+                <div class="sidebar-disclaimer">
+                    <div class="disclaimer-title">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                        </svg>
+                        <span>Demo Dataset Notice</span>
+                    </div>
+                    <p>{{ disclaimer }}</p>
+                </div>
+            </aside>
+
+            <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+            <!-- Chat Panel -->
+            <main class="chat-panel">
+                <div id="chat-messages" class="chat-messages" role="log" aria-live="polite" aria-label="Chat conversation">
+                    <!-- Welcome / Empty State -->
+                    <section id="empty-state" class="empty-state">
+                        <div class="welcome-card">
+                            <div class="welcome-badge">AI-Powered Campus FAQ Assistant</div>
+                            <h2>Welcome to CampusHelp AI</h2>
+                            <p class="welcome-desc">
+                                Ask campus-related questions in natural language—even phrased differently from standard FAQs.
+                                Powered locally by <strong>NLTK preprocessing</strong>, <strong>TF-IDF vectorization</strong>,
+                                and <strong>cosine similarity</strong>.
+                            </p>
+                            <div class="demo-banner">
+                                <strong>Note:</strong> Responses come from an illustrative demonstration FAQ dataset and should be customized with verified institutional policies before real-world deployment.
+                            </div>
+                        </div>
+
+                        <div class="suggestions-block">
+                            <h3>Suggested Questions to Try</h3>
+                            <div class="suggestions-grid">
+                                {% for sug in suggestions %}
+                                <button
+                                    type="button"
+                                    class="suggestion-card suggestion-trigger"
+                                    data-question="{{ sug.question }}"
+                                >
+                                    <span class="sug-cat">{{ sug.category }}</span>
+                                    <span class="sug-text">{{ sug.question }}</span>
+                                </button>
+                                {% endfor %}
+                                <button
+                                    type="button"
+                                    class="suggestion-card suggestion-trigger suggestion-paraphrase"
+                                    data-question="When does the college close?"
+                                >
+                                    <span class="sug-cat">Paraphrase Test</span>
+                                    <span class="sug-text">When does the college close?</span>
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Typing Indicator -->
+                <div id="typing-indicator" class="typing-indicator" hidden aria-live="polite">
+                    <div class="bot-avatar-sm" aria-hidden="true">AI</div>
+                    <div class="typing-bubble">
+                        <span class="typing-label">CampusHelp AI is analyzing your question</span>
+                        <span class="typing-dots" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Input Composer -->
+                <footer class="composer-area">
+                    <form id="chat-form" class="composer-form" novalidate>
+                        <div class="input-wrapper">
+                            <input
+                                id="question-input"
+                                type="text"
+                                name="question"
+                                autocomplete="off"
+                                maxlength="500"
+                                placeholder="Ask a campus question (e.g., When does the college close?, library hours, exam schedule...)"
+                                aria-label="Enter your campus question"
+                            >
+                        </div>
+                        <button id="send-btn" class="send-btn" type="submit" aria-label="Send question">
+                            <span>Send</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </form>
+                    <p class="composer-hint">Press <kbd>Enter</kbd> to send · Answers are matched locally via TF-IDF &amp; Cosine Similarity</p>
+                </footer>
+            </main>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
