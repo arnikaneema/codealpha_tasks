@@ -105,7 +105,7 @@ All API configuration is kept on the backend in `.env` (never in frontend JavaSc
 ---
 
 # CampusHelp AI — Smart College FAQ Chatbot
-
+https://campushelp-ai-janq.onrender.com/ - LIVE LINK
 Built as **CodeAlpha Artificial Intelligence Internship — Task 2**.
 
 An intelligent FAQ chatbot that helps students find answers to common college-related questions using Natural Language Processing (NLP), TF-IDF vectorization, and Cosine Similarity.
