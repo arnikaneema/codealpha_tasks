@@ -102,3 +102,81 @@ All API configuration is kept on the backend in `.env` (never in frontend JavaSc
 - `GET /api/health` — Returns backend & translation provider readiness (`200` if configured, `503` if missing keys).
 - `GET /api/languages` — Returns supported language codes, names, speech codes, and character limits.
 - `POST /api/translate` — Accepts JSON `{ "text": "...", "source_lang": "en", "target_lang": "hi" }` and returns `{ "translated_text": "...", "source_lang": "en", "target_lang": "hi", "provider": "mymemory" }`.
+---
+
+# CampusHelp AI — Smart College FAQ Chatbot
+
+Built as **CodeAlpha Artificial Intelligence Internship — Task 2**.
+
+An intelligent FAQ chatbot that helps students find answers to common college-related questions using Natural Language Processing (NLP), TF-IDF vectorization, and Cosine Similarity.
+
+## Features
+
+- **NLP Preprocessing:** Text normalization, tokenization, stopword removal, and stemming using NLTK.
+- **TF-IDF Vectorization:** Converts FAQ questions into numerical representations.
+- **Cosine Similarity:** Matches student queries with the most relevant FAQ.
+- **50 Sample FAQs:** Covers 10 categories, including admissions, attendance, examinations, fees, placements, and library facilities.
+- **Smart Fallback:** Handles unrelated or low-confidence questions.
+- **Interactive Chat Interface:** Suggested questions, chat history, timestamps, and responsive design.
+- **Flask Backend:** REST API for processing questions and returning answers.
+
+## Project Structure
+
+```text
+CampusHelp_AI/
+├── app.py
+├── chatbot.py
+├── nlp_processor.py
+├── faq_data.json
+├── requirements.txt
+├── README.md
+├── static/
+│   ├── css/
+│   └── js/
+├── templates/
+│   └── index.html
+└── tests/
+    └── test_chatbot.py
+```
+
+## Quick Start (Run Locally)
+
+### 1. Navigate to the project folder
+
+```bash
+cd CampusHelp_AI
+```
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Start the application
+
+```bash
+python app.py
+```
+
+### 4. Open in your browser
+
+**http://127.0.0.1:5055**
+
+## Run Tests
+
+```bash
+python -m pytest tests/test_chatbot.py -v
+```
+
+## Technologies Used
+
+- Python
+- Flask
+- NLTK
+- Scikit-learn
+- TF-IDF
+- Cosine Similarity
+- HTML, CSS, JavaScript
+
+**Note:** The FAQ dataset contains illustrative sample information. Replace it with verified institutional policies before real-world use.
